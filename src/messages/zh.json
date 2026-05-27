@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "title": "Zubizuri（祖比祖里桥）",
+    "description": "毕尔巴鄂Zubizuri桥的完整旅游指南。了解这一标志性建筑地标、位置和游览信息。"
+  },
+  "header": {
+    "home": "首页",
+    "gallery": "图库",
+    "reviews": "评价",
+    "map": "地图",
+    "backToHome": "返回首页"
+  },
+  "hero": {
+    "title": "Zubizuri",
+    "subtitle": "桥 · 毕尔巴鄂",
+    "rating": "4.4",
+    "reviewCount": "13,076 条评价",
+    "type": "桥",
+    "openMaps": "在Google地图上查看位置"
+  },
+  "intro": {
+    "title": "探索Zubizuri",
+    "description": "Zubizuri桥（又称Campo Volantin桥）是西班牙毕尔巴鄂最具标志性的建筑地标之一。由著名的伊拉克裔英国建筑师扎哈·哈迪德（Zaha Hadid）设计，这座弯曲的白色人行桥连接着毕尔巴鄂河口两岸的阿班多（Abando）和乌里维拉特（Uribitarte）街区。它是当地人和游客都必去的参考点。",
+    "visitGuide": {
+      "title": "游览建议",
+      "items": [
+        "桥梁全天24小时开放，全年无休。",
+        "是建筑摄影的绝佳地点，尤其是在"黄金时段"。",
+        "您可以结合河口漫步和阿班多区的游览一起进行。"
+      ]
+    },
+    "alsoKnownAs": {
+      "title": "亮点",
+      "items": [
+        "扎哈·哈迪德设计",
+        "弯曲白色结构",
+        "河口上的人行道",
+        "集成LED照明"
+      ]
+    }
+  },
+  "knowledge": {
+    "title": "关于Zubizuri",
+    "sections": [
+      {
+        "id": "history",
+        "title": "历史背景",
+        "content": "Zubizuri桥于1997年落成，是毕尔巴鄂雄心勃勃的城市再生计划的一部分。其巴斯克语名称意为"白桥"，指的是其标志性的亮白色。该作品由普利兹克奖得主扎哈·哈迪德设计，已成为该市的现代象征之一。"
+      },
+      {
+        "id": "layout",
+        "title": "设计与结构",
+        "content": "这座桥长约25米，设有允许自然光透过的玻璃桥面。其弯曲和不对称的结构旨在与城市环境和谐融合，并促进河口两岸之间的行人通行。"
+      },
+      {
+        "id": "culture",
+        "title": "文化意义",
+        "content": "Zubizuri不仅是一个交通基础设施，也是一件公共艺术作品，反映了毕尔巴鄂从工业城市向一流文化和旅游中心的转型。它是该市被拍摄最多的地点之一。"
+      },
+      {
+        "id": "biodiversity",
+        "title": "生态与环境",
+        "content": "Zubizuri位于毕尔巴鄂河口上方，提供水和周围建筑的全景视图。该区域在两岸都设有景观人行步道，形成了一个支持当地生物多样性的城市生态走廊。"
+      },
+      {
+        "id": "facilities",
+        "title": "设施与服务",
+        "content": "Zubizuri周边拥有完善的公共交通连接，包括附近的阿班多地铁站。附近有许多餐厅、咖啡馆和商店，让游客在探索这座建筑杰作的同时享受当地文化。"
+      }
+    ]
+  },
+  "basicInfo": {
+    "title": "基础信息",
+    "officialName": "正式名称",
+    "officialNameValue": "Zubizuri桥（Campo Volantin桥）",
+    "type": "景点类型",
+    "typeValue": "人行桥",
+    "country": "国家",
+    "countryValue": "西班牙",
+    "city": "城市",
+    "cityValue": "毕尔巴鄂",
+    "googleRating": "谷歌评分",
+    "googleRatingValue": "4.4 (13,076)",
+    "address": "地址",
+    "addressValue": "Zubizuri, Abando, 48001 Bilbao, Biscay, Spain",
+    "plusCode": "Plus Code",
+    "plusCodeValue": "738C+GV Bilbao, Spain"
+  },
+  "hours": {
+    "title": "开放时间",
+    "park": "景区开放",
+    "parkTime": "全天24小时开放",
+    "bestTime": "最佳游览时间",
+    "bestTimeSpring": "春季：气候宜人，适合散步",
+    "bestTimeSummer": "夏季：白天时间长，适合夜间摄影",
+    "bestTimeAutumn": "秋季：柔和光线，周围环境色彩温暖",
+    "bestTimeWinter": "冬季：安静的氛围，游客较少",
+    "tip": "桥梁全天24小时开放，一天中的任何时间都适合参观。"
+  },
+  "tickets": {
+    "title": "门票信息",
+    "park": "桥梁参观",
+    "parkPrice": "免费入场",
+    "parking": "停车",
+    "parkingPrice": "附近有停车位（付费）",
+    "guided": "导游服务",
+    "guidedPrice": "自助游览"
+  },
+  "transport": {
+    "title": "交通指南",
+    "fromCenter": "从毕尔巴鄂市中心",
+    "fromCenterDesc": "从市中心步行即可到达桥梁。",
+    "fromStation": "从火车站",
+    "fromStationDesc": "可乘坐本地公共交通到达，附近有站点。",
+    "fromAirport": "从机场",
+    "fromAirportDesc": "从毕尔巴鄂机场，可乘坐公交车或出租车前往市中心。",
+    "publicTransport": "公共交通",
+    "publicTransportDesc": "毕尔巴鄂公共交通网络连接良好，附近有站点。",
+    "walking": "步行",
+    "walkingDesc": "从城市多个区域步行即可到达。",
+    "driving": "自驾",
+    "drivingDesc": "可驾车到达，附近有停车选项。"
+  },
+  "route": {
+    "title": "推荐游览路线",
+    "overview": "在毕尔巴鄂市中心和河口悠闲漫步。",
+    "steps": [
+      "从阿班多（Abando）车站开始",
+      "步行前往Zubizuri桥",
+      "通过桥梁穿越河口",
+      "欣赏周围建筑的美景",
+      "继续前往乌里维拉特（Uribitarte）区"
+    ]
+  },
+  "photoSpots": {
+    "title": "绝佳拍照点",
+    "spots": [
+      {
+        "title": "桥梁正面视图",
+        "description": "白色弯曲结构的正面视图为建筑摄影提供了绝佳机会。",
+        "location": "阿班多侧",
+        "image": "/gallery/zubizuri (1).jpg"
+      },
+      {
+        "title": "从乌里维拉特河岸",
+        "description": "从对岸看桥提供了其设计的独特视角。",
+        "location": "乌里维拉特侧",
+        "image": "/gallery/zubizuri (2).jpg"
+      },
+      {
+        "title": "玻璃桥面细节",
+        "description": "桥梁的玻璃桥面为细节摄影创造了令人惊叹的视觉效果。",
+        "location": "桥上",
+        "image": "/gallery/zubizuri (3).jpg"
+      },
+      {
+        "title": "LED照明夜景",
+        "description": "桥梁集成的LED照明使其在夜间特别上镜。",
+        "location": "任何角度",
+        "image": "/gallery/zubizuri (4).jpg"
+      }
+    ]
+  },
+  "hotels": {
+    "title": "周边住宿指南",
+    "hotels": [
+      {
+        "name": "毕尔巴鄂市中心区",
+        "desc": "毕尔巴鄂中心区可轻松前往Zubizuri，附近有众多酒店、餐厅和商店。",
+        "price": "推荐区域"
+      },
+      {
+        "name": "阿班多（Abando）区",
+        "desc": "一个中心且交通便利的社区，适合寻求便利和步行通道的人。",
+        "price": "推荐区域"
+      },
+      {
+        "name": "乌里维拉特（Uribitarte）区",
+        "desc": "位于河对岸，该区域提供可观赏桥梁景色的住宿选项。",
+        "price": "推荐区域"
+      },
+      {
+        "name": "河口区",
+        "desc": "毕尔巴鄂城市更新的核心区域，靠近主要旅游景点。",
+        "price": "推荐区域"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "照片画廊",
+    "subtitle": "Zubizuri桥美景",
+    "captions": [
+      "正面视图",
+      "弯曲结构",
+      "建筑细节",
+      "夜景",
+      "从河岸看",
+      "LED照明",
+      "在桥上行走",
+      "河口景色",
+      "现代建筑",
+      "玻璃细节",
+      "城市景观",
+      "毕尔巴鄂风景"
+    ],
+    "viewAll": "在Google地图上查看位置",
+    "showAll": "显示完整照片",
+    "showLess": "收起照片"
+  },
+  "reviews": {
+    "title": "游客评价",
+    "declaration": "评价信息可通过Google地图查看。",
+    "moreReviews": "在Google地图上查看更多评价",
+    "items": [
+      {
+        "name": "Carlos M.",
+        "rating": 5,
+        "date": "2026-04-15",
+        "text": "建筑杰作。扎哈·哈迪德的设计简直令人惊叹。毕尔巴鄂必访之地。"
+      },
+      {
+        "name": "Elena R.",
+        "rating": 5,
+        "date": "2026-03-20",
+        "text": "我喜欢这座桥。白天和夜晚都很美。LED照明让它看起来充满未来感。"
+      },
+      {
+        "name": "Javier L.",
+        "rating": 4,
+        "date": "2026-05-01",
+        "text": "毕尔巴鄂的标志性地标。虽然有时人很多，但值得一游。"
+      },
+      {
+        "name": "Marta S.",
+        "rating": 5,
+        "date": "2026-02-10",
+        "text": "作为建筑爱好者，我对这座桥的曲线设计印象深刻。真正的艺术品。"
+      },
+      {
+        "name": "Aitor P.",
+        "rating": 5,
+        "date": "2025-11-22",
+        "text": "非常适合散步和拍照的地点。周围环境非常宜人，交通便利。"
+      },
+      {
+        "name": "Nerea G.",
+        "rating": 5,
+        "date": "2025-09-15",
+        "text": "白桥和河水之间的对比创造了美丽的画面。我每次去市中心都会参观它。"
+      }
+    ]
+  },
+  "mapSection": {
+    "title": "地图位置",
+    "subtitle": "Zubizuri, Abando, 48001 Bilbao, Biscay, Spain",
+    "openMaps": "在Google地图上查看位置"
+  },
+  "footer": {
+    "brandName": "Zubizuri",
+    "brandSubtitle": "桥 · 毕尔巴鄂",
+    "rights": "© 2026 Zubizuri独立旅游研究协会 · 保留所有权利。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "cookies": "Cookie 设置",
+    "officialResourcesTitle": "相关资源与资讯",
+    "officialLinks": {
+      "spainTourism": "西班牙国家旅游局",
+      "basqueTourism": "巴斯克自治区官方旅游局",
+      "bilbaoTourism": "毕尔巴鄂市政府官方旅游局",
+      "basqueHeritage": "巴斯克文化遗产数字档案库",
+      "bilbaoGeo": "毕尔巴鄂空间数据基础设施平台"
+    },
+    "disclaimer": "本网站是一个独立的第三方旅游资讯项目。我们与当地政府或其他官方机构没有任何关联。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lastUpdated": "最后更新：2026年5月",
+    "sections": [
+      {
+        "title": "信息收集",
+        "content": "当您访问我们的网站时，我们可能会自动收集有关您设备、浏览器和浏览行为的基本信息，以便为您提供更好的用户体验。这些信息不包含您的身份特征。"
+      },
+      {
+        "title": "Cookie 的使用",
+        "content": "我们使用 Cookie 来分析网站流量并优化页面内容。您可以通过本站底部的 Cookie 设置选项来随时管理您的偏好。"
+      },
+      {
+        "title": "数据安全与保护",
+        "content": "我们致力于保护您的隐私数据安全，不会将您的浏览数据出售、出租或交易给任何第三方商业机构。"
+      }
+    ]
+  },
+  "terms": {
+    "title": "服务条款",
+    "lastUpdated": "最后更新：2026年5月",
+    "sections": [
+      {
+        "title": "网站内容与使用",
+        "content": "本网站提供有关Zubizuri桥的旅游、交通及历史信息。所有内容仅供参考，景点的实际开放时间和票务信息可能随时更改，请以官方发布为准。"
+      },
+      {
+        "title": "知识产权说明",
+        "content": "本网站上的文本、图像和排版设计受版权保护。未经明确的书面许可，任何人不得将网站内容用于商业盈利用途。"
+      },
+      {
+        "title": "免责声明",
+        "content": "我们尽最大努力确保信息的准确性与时效性，但对于因使用本网站提供的信息而直接或间接造成的任何行程延误或损失，本站不承担法律责任。"
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Cookie 设置",
+    "description": "管理您的Cookie偏好。",
+    "essential": {
+      "title": "必要的Cookie",
+      "description": "基本网站功能所需，无法关闭。",
+      "badge": "始终启用"
+    },
+    "analytics": {
+      "title": "分析",
+      "description": "帮助我们了解访客行为并改进网站。"
+    },
+    "marketing": {
+      "title": "营销",
+      "description": "用于跨网站跟踪和个性化广告展示。"
+    },
+    "save": "保存设置",
+    "saved": "设置已保存！"
+  },
+  "officialManagement": {
+    "title": "关于Zubizuri",
+    "text": "Zubizuri桥（Campo Volantin桥）是西班牙毕尔巴鄂的标志性建筑地标，由著名建筑师扎哈·哈迪德设计。该区域由毕尔巴鄂市政府及相关城市规划和环境管理部门共同进行生态保护和日常管理。"
+  }
+}

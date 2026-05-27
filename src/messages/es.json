@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "title": "Zubizuri - Puente Peatonal",
+    "description": "Guía completa del puente Zubizuri en Bilbao. Conoce este icono arquitectónico, su ubicación, información de visita y consejos de viaje."
+  },
+  "header": {
+    "home": "Inicio",
+    "gallery": "Galería",
+    "reviews": "Reseñas",
+    "map": "Mapa",
+    "backToHome": "Volver al inicio"
+  },
+  "hero": {
+    "title": "Zubizuri",
+    "subtitle": "Puente · Bilbao",
+    "rating": "4.4",
+    "reviewCount": "13,076 reseñas",
+    "type": "Puente",
+    "openMaps": "Ver en Google Maps"
+  },
+  "intro": {
+    "title": "Descubre Zubizuri",
+    "description": "El puente Zubizuri (también conocido como Puente Campo Volantin) es una de las obras arquitectónicas más emblemáticas de Bilbao, España. Diseñado por la reconocida arquitecta iraquí-británica Zaha Hadid, este puente peatonal de estructura curva y aspecto futurista conecta los barrios de Abando y Uribitarte sobre la ría de Bilbao. Es un punto de referencia imprescindible tanto para locales como para turistas.",
+    "visitGuide": {
+      "title": "Consejos de visita",
+      "items": [
+        "El puente es accesible las 24 horas del día, todos los días del año.",
+        "Es un lugar perfecto para fotografía arquitectónica, especialmente durante la 'hora dorada'.",
+        "Puedes combinar la visita con un paseo por la ría y la zona de Abando."
+      ]
+    },
+    "alsoKnownAs": {
+      "title": "Aspectos destacados",
+      "items": [
+        "Diseño de Zaha Hadid",
+        "Estructura curva blanca",
+        "Pasarela peatonal sobre la ría",
+        "Iluminación LED integrada"
+      ]
+    }
+  },
+  "knowledge": {
+    "title": "Sobre Zubizuri",
+    "sections": [
+      {
+        "id": "history",
+        "title": "Antecedentes históricos",
+        "content": "El puente Zubizuri fue inaugurado en 1997 como parte del ambicioso plan de regeneración urbana de Bilbao. Su nombre en euskera significa 'puente blanco', en referencia a su característico color blanco brillante. La obra fue diseñada por Zaha Hadid, premio Pritzker, y se ha convertido en uno de los símbolos modernos de la ciudad."
+      },
+      {
+        "id": "layout",
+        "title": "Diseño y estructura",
+        "content": "El puente tiene una longitud de aproximadamente 25 metros y cuenta con una cubierta de cristal que permite el paso de la luz natural. Su estructura curva y asimétrica está diseñada para integrarse armoniosamente con el entorno urbano y facilitar el tránsito peatonal entre las dos orillas de la ría."
+      },
+      {
+        "id": "culture",
+        "title": "Significado cultural",
+        "content": "Zubizuri no es solo una infraestructura de transporte, sino también una obra de arte pública que refleja la transformación de Bilbao desde una ciudad industrial hacia un centro cultural y turístico de primer orden. Es uno de los lugares más fotografiados de la ciudad."
+      },
+      {
+        "id": "biodiversity",
+        "title": "Entorno ecológico",
+        "content": "Situado sobre la ría de Bilbao, el puente ofrece vistas panorámicas del agua y de la arquitectura circundante. La zona cuenta con paseos peatonales ajardinados en ambas orillas, creando un corredor ecológico urbano que favorece la biodiversidad local."
+      },
+      {
+        "id": "facilities",
+        "title": "Instalaciones y servicios",
+        "content": "El entorno del Zubizuri cuenta con excelentes conexiones de transporte público, incluyendo la parada de metro de Abando nearby. En los alrededores se encuentran numerosos restaurantes, cafeterías y tiendas, permitiendo a los visitantes disfrutar de la cultura local mientras exploran esta obra maestra arquitectónica."
+      }
+    ]
+  },
+  "basicInfo": {
+    "title": "Información básica",
+    "officialName": "Nombre oficial",
+    "officialNameValue": "Puente Zubizuri (Puente Campo Volantin)",
+    "type": "Tipo de atracción",
+    "typeValue": "Puente peatonal",
+    "country": "País",
+    "countryValue": "España",
+    "city": "Ciudad",
+    "cityValue": "Bilbao",
+    "googleRating": "Valoración de Google",
+    "googleRatingValue": "4.4 (13,076)",
+    "address": "Dirección",
+    "addressValue": "Zubizuri, Abando, 48001 Bilbao, Biscay, Spain",
+    "plusCode": "Código Plus",
+    "plusCodeValue": "738C+GV Bilbao, Spain"
+  },
+  "hours": {
+    "title": "Horario de visita",
+    "park": "Acceso al sitio",
+    "parkTime": "Abierto las 24 horas del día",
+    "bestTime": "Mejor época para visitar",
+    "bestTimeSpring": "Primavera: Temperatura agradable, ideal para paseos",
+    "bestTimeSummer": "Verano: Días largos, perfecto para fotografía nocturna",
+    "bestTimeAutumn": "Otoño: Luz suave, colores cálidos en el entorno",
+    "bestTimeWinter": "Invierno: Ambiente tranquilo, menos turistas",
+    "tip": "El puente es accesible las 24 horas, cualquier momento del día es bueno para visitarlo."
+  },
+  "tickets": {
+    "title": "Información de entrada",
+    "park": "Visita al puente",
+    "parkPrice": "Entrada gratuita",
+    "parking": "Aparcamiento",
+    "parkingPrice": "Aparcamiento disponible en los alrededores (de pago)",
+    "guided": "Visitas guiadas",
+    "guidedPrice": "Autoguiado"
+  },
+  "transport": {
+    "title": "Cómo llegar",
+    "fromCenter": "Desde el centro de Bilbao",
+    "fromCenterDesc": "El puente está a corta distancia a pie del centro de la ciudad.",
+    "fromStation": "Desde la estación de tren",
+    "fromStationDesc": "Accesible en transporte público local, con paradas cercanas.",
+    "fromAirport": "Desde el aeropuerto",
+    "fromAirportDesc": "Desde el Aeropuerto de Bilbao, puedes tomar el autobús o taxi hasta el centro.",
+    "publicTransport": "Transporte público",
+    "publicTransportDesc": "Bien conectado por la red de transporte público de Bilbao, con paradas cercanas.",
+    "walking": "Caminando",
+    "walkingDesc": "Accesible a pie desde múltiples zonas de la ciudad.",
+    "driving": "En coche",
+    "drivingDesc": "Accesible en coche, con opciones de aparcamiento en los alrededores."
+  },
+  "route": {
+    "title": "Ruta recomendada",
+    "overview": "Un paseo relajado por el centro de Bilbao y la ría.",
+    "steps": [
+      "Comienza en la estación de Abando",
+      "Camine hacia el puente Zubizuri",
+      "Cruce la ría por el puente",
+      "Disfrute de las vistas de la arquitectura circundante",
+      "Continúe hacia la zona de Uribitarte"
+    ]
+  },
+  "photoSpots": {
+    "title": "Mejores lugares para fotos",
+    "spots": [
+      {
+        "title": "Vista frontal del puente",
+        "description": "La vista frontal de la estructura curva blanca ofrece oportunidades excelentes para la fotografía arquitectónica.",
+        "location": "Lado de Abando",
+        "image": "/gallery/zubizuri (1).jpg"
+      },
+      {
+        "title": "Desde la ribera de Uribitarte",
+        "description": "La vista del puente desde la otra orilla ofrece una perspectiva única de su diseño.",
+        "location": "Lado de Uribitarte",
+        "image": "/gallery/zubizuri (2).jpg"
+      },
+      {
+        "title": "Detalle de la cubierta de cristal",
+        "description": "El suelo de cristal del puente crea un efecto visual impresionante para la fotografía de detalle.",
+        "location": "Sobre el puente",
+        "image": "/gallery/zubizuri (3).jpg"
+      },
+      {
+        "title": "Vista nocturna con iluminación LED",
+        "description": "La iluminación LED integrada en el puente lo hace especialmente fotogénico durante la noche.",
+        "location": "Cualquier ángulo",
+        "image": "/gallery/zubizuri (4).jpg"
+      }
+    ]
+  },
+  "hotels": {
+    "title": "Guía de alojamiento",
+    "hotels": [
+      {
+        "name": "Centro de Bilbao",
+        "desc": "La zona central de Bilbao ofrece acceso fácil a Zubizuri, con numerosos hoteles, restaurantes y tiendas cercanas.",
+        "price": "Recomendado"
+      },
+      {
+        "name": "Zona de Abando",
+        "desc": "Un barrio céntrico y bien comunicado, ideal para aquellos que buscan comodidad y acceso peatonal.",
+        "price": "Recomendado"
+      },
+      {
+        "name": "Zona de Uribitarte",
+        "desc": "Situada al otro lado de la ría, esta zona ofrece opciones de alojamiento con vistas al puente.",
+        "price": "Recomendado"
+      },
+      {
+        "name": "Zona de la Ría",
+        "desc": "El corazón de la regeneración urbana de Bilbao, cerca de las principales atracciones turísticas.",
+        "price": "Recomendado"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Galería de fotos",
+    "subtitle": "Vistas del puente Zubizuri",
+    "captions": [
+      "Vista frontal",
+      "Estructura curva",
+      "Detalle arquitectónico",
+      "Vista nocturna",
+      "Desde la ribera",
+      "Iluminación LED",
+      "Caminando por el puente",
+      "Vista de la ría",
+      "Arquitectura moderna",
+      "Detalle del cristal",
+      "Vista urbana",
+      "Paisaje de Bilbao"
+    ],
+    "viewAll": "Ver en Google Maps",
+    "showAll": "Ver todas las fotos",
+    "showLess": "Ver menos"
+  },
+  "reviews": {
+    "title": "Reseñas de visitantes",
+    "declaration": "Las reseñas de los visitantes se pueden consultar a través de Google Maps.",
+    "moreReviews": "Ver más reseñas en Google Maps",
+    "items": [
+      {
+        "name": "Carlos M.",
+        "rating": 5,
+        "date": "2026-04-15",
+        "text": "Una obra maestra arquitectónica. El diseño de Zaha Hadid es simplemente impresionante. Una visita obligada en Bilbao."
+      },
+      {
+        "name": "Elena R.",
+        "rating": 5,
+        "date": "2026-03-20",
+        "text": "Me encanta este puente. Es precioso tanto de día como de noche. La iluminación LED le da un aspecto futurista."
+      },
+      {
+        "name": "Javier L.",
+        "rating": 4,
+        "date": "2026-05-01",
+        "text": "Un punto de referencia icónico en Bilbao. Aunque a veces hay mucha gente, merece la pena visitarlo."
+      },
+      {
+        "name": "Marta S.",
+        "rating": 5,
+        "date": "2026-02-10",
+        "text": "Como amante de la arquitectura, quedé profundamente impresionada por el diseño curvilíneo de este puente. Una verdadera obra de arte."
+      },
+      {
+        "name": "Aitor P.",
+        "rating": 5,
+        "date": "2025-11-22",
+        "text": "Excelente ubicación para pasear y hacer fotos. El entorno es muy agradable y está bien comunicado."
+      },
+      {
+        "name": "Nerea G.",
+        "rating": 5,
+        "date": "2025-09-15",
+        "text": "El contraste entre el puente blanco y el agua de la ría crea una imagen preciosa. Lo visito cada vez que voy al centro."
+      }
+    ]
+  },
+  "mapSection": {
+    "title": "Ubicación en el mapa",
+    "subtitle": "Zubizuri, Abando, 48001 Bilbao, Biscay, Spain",
+    "openMaps": "Ver en Google Maps"
+  },
+  "footer": {
+    "brandName": "Zubizuri",
+    "brandSubtitle": "Puente · Bilbao",
+    "rights": "© 2026 Asociación Independiente de Investigación Turística de Zubizuri · Todos los derechos reservados.",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "cookies": "Configuración de cookies",
+    "officialResourcesTitle": "Recursos y información relacionados",
+    "officialLinks": {
+      "spainTourism": "Turismo de España",
+      "basqueTourism": "Turismo del País Vasco",
+      "bilbaoTourism": "Turismo de Bilbao",
+      "basqueHeritage": "Patrimonio Cultural Vasco",
+      "bilbaoGeo": "Infraestructura de Datos Espaciales de Bilbao"
+    },
+    "disclaimer": "Este sitio web es un proyecto independiente de información turística de terceros. No estamos afiliados con el gobierno local u otras agencias oficiales."
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "lastUpdated": "Última actualización: Mayo 2026",
+    "sections": [
+      {
+        "title": "Recopilación de información",
+        "content": "Cuando visita nuestro sitio web, podemos recopilar automáticamente información básica sobre su dispositivo, navegador y comportamiento de navegación para brindarle una mejor experiencia de usuario. Esta información no contiene su identidad personal."
+      },
+      {
+        "title": "Uso de cookies",
+        "content": "Utilizamos cookies para analizar el tráfico del sitio web y optimizar el contenido de las páginas. Puede gestionar sus preferencias en cualquier momento a través de la opción de Configuración de cookies en la parte inferior de nuestro sitio."
+      },
+      {
+        "title": "Seguridad y protección de datos",
+        "content": "Nos comprometemos a proteger la seguridad de sus datos de privacidad y no venderemos, alquilaremos ni comerciaremos con sus datos de navegación a ninguna organización comercial de terceros."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Términos de servicio",
+    "lastUpdated": "Última actualización: Mayo 2026",
+    "sections": [
+      {
+        "title": "Contenido y uso del sitio",
+        "content": "Este sitio web proporciona información sobre Zubizuri, incluyendo turismo, transporte e historia. Todo el contenido es solo para referencia. El horario real de visita y la información de entradas pueden cambiar en cualquier momento, consulte los anuncios oficiales."
+      },
+      {
+        "title": "Propiedad intelectual",
+        "content": "El texto, las imágenes y los diseños de diseño en este sitio web están protegidos por derechos de autor. Sin permiso explícito por escrito, nadie puede utilizar el contenido del sitio web con fines comerciales."
+      },
+      {
+        "title": "Descargo de responsabilidad",
+        "content": "Hacemos todo lo posible para garantizar la precisión y actualidad de la información, pero no asumimos responsabilidad legal por cualquier retraso de viaje o pérdida causada directa o indirectamente por el uso de la información proporcionada en este sitio web."
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Configuración de cookies",
+    "description": "Gestione sus preferencias de cookies.",
+    "essential": {
+      "title": "Cookies esenciales",
+      "description": "Necesarias para la funcionalidad básica del sitio web y no se pueden desactivar.",
+      "badge": "Siempre activas"
+    },
+    "analytics": {
+      "title": "Análisis",
+      "description": "Nos ayudan a comprender el comportamiento de los visitantes y mejorar el sitio web."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "description": "Utilizadas para el seguimiento entre sitios y la entrega de anuncios personalizados."
+    },
+    "save": "Guardar preferencias",
+    "saved": "¡Preferencias guardadas!"
+  },
+  "officialManagement": {
+    "title": "Sobre Zubizuri",
+    "text": "El puente Zubizuri (Puente Campo Volantin) es una obra arquitectónica icónica en Bilbao, España, diseñada por la reconocida arquitecta Zaha Hadid. El área es gestionada conjuntamente para la protección ecológica y las operaciones diarias por el Ayuntamiento de Bilbao y los departamentos relacionados de urbanismo y medio ambiente."
+  }
+}
