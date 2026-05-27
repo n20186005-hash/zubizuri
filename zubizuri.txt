@@ -1,0 +1,106 @@
+你正在用（Next.js开发）
+为一个新景点【 Zubizuri 】构建静态/Next.js 单页指南网站。
+页面只需要支持中文和英文双语言
+
+zubizuri
+西班牙
+巴斯克自治区	Zubizuri
+4.4(13,076)
+桥
+
+Zubizuri, Abando, 48001 Bilbao, Biscay, Spain
+738C+GV Bilbao, Spain
+
+https://maps.app.goo.gl/HGy54mUWxqaNKuT8A
+
+
+
+首屏背景图要引用以下
+C:\Users\Administrator\Downloads\西班牙\zubizuri\public\gallery
+
+
+删除原先友情链接，新增以下友情链接
+
+西班牙国家旅游局
+https://www.spain.info/
+
+巴斯克自治区官方旅游局
+https://turismoa.euskadi.eus/eu/
+
+毕尔巴鄂市政府官方旅游局
+https://www.bilbaoturismo.net/BilbaoTurismo/es/turistas
+
+巴斯克文化遗产数字档案库
+https://www.euskadi.eus/hasiera/
+
+毕尔巴鄂空间数据基础设施平台
+https://www.geobilbao.eus
+
+
+
+
+在Google地图上查看位置都跳转为 https://maps.app.goo.gl/HGy54mUWxqaNKuT8A
+页面一共四个链接每一个都需要修改
+
+
+照片画廊
+精彩照片 显示照片不全目前只显示8张，需要有显示完整照片显示功能
+检查照片名称是否正确并修正
+
+
+删除 探索更多 板块
+
+
+首屏谷歌地图位置跳转为 https://maps.app.goo.gl/HGy54mUWxqaNKuT8A
+
+照片画廊
+在Google地图上查看位置跳转为 https://maps.app.goo.gl/HGy54mUWxqaNKuT8A
+
+游客评价
+在Google地图上查看位置跳转为 https://maps.app.goo.gl/HGy54mUWxqaNKuT8A
+
+地图位置
+在Google地图上查看位置跳转为 https://maps.app.goo.gl/HGy54mUWxqaNKuT8A
+
+首屏右侧切换中文的时候 网站没转为/zh
+
+新增西班牙语
+
+
+生成一个文件忽略不需要上传的文件
+
+
+
+
+
+为您整理了 Zubizuri（苏维苏里桥，又称白桥）及周边区域严格从国家级机构向下延伸至地方专业建筑与规划数据库的5个纯正官方政府链接链条。由于该桥是一座具备高度话题性的现代市政基础设施，这套结构直接对应了它的“旅游地标+现代建筑+市政基建”三重属性：
+
+**1. 国家级：西班牙国家旅游局（Turespaña）**
+
+* **主管政府部门**：西班牙工业与旅游部 (Ministerio de Industria y Turismo)
+* **官方网站**：[spain.info](https://www.spain.info)
+* **数据价值**：提供西班牙国家层面的宏观出入境旅游指引，以及毕尔巴鄂作为西班牙北部核心旅游城市的国家级品牌背书。
+
+**2. 大区级：巴斯克自治区官方旅游局（Turismo Euskadi）**
+
+* **主管政府部门**：巴斯克自治区政府旅游、贸易和消费部 (Departamento de Turismo, Comercio y Consumo del Gobierno Vasco)
+* **官方网站**：[turismo.euskadi.eus](https://turismo.euskadi.eus)
+* **数据价值**：统筹整个巴斯克自治区的官方旅游资源。提供毕尔巴鄂大都会区与周边市镇的联动路线、巴斯克地区现代建筑巡礼的官方导览方案及跨域交通指引。
+
+**3. 市级：毕尔巴鄂市政府官方旅游局（Bilbao Turismo）**
+
+* **主管政府部门**：毕尔巴鄂市议会 (Ayuntamiento de Bilbao / Bilboko Udala)
+* **官方网站**：[bilbaoturismo.net](https://www.bilbaoturismo.net)
+* **数据价值**：直击 Zubizuri 桥的具体位置。提供沿着内维翁河（Ría de Bilbao）的市政步行道指引、桥梁亮灯时间，以及其与相邻的古根海姆博物馆等核心景点的精确联动导览。
+
+**4. 专项文化遗产/建筑数据库：巴斯克文化遗产数字档案库（Ondarea）**
+
+* **主管政府部门**：巴斯克自治区政府文化与语言政策部 (Departamento de Cultura y Política Lingüística)
+* **官方网站**：[euskadi.eus/app/ondarea](https://www.google.com/search?q=https://www.euskadi.eus/app/ondarea/)
+* **数据价值**：这是巴斯克自治区最高标准的不动产与文化遗产（Patrimonio Cultural）档案库。该数据库不仅收录古典建筑，也涵盖评估当代重要地标建筑群（由圣地亚哥·卡拉特拉瓦设计的 Zubizuri 桥代表了毕尔巴鄂城市复兴的重要节点）的官方专业测绘与历史背景。
+
+**5. 地方级专业基建与空间数据库：毕尔巴鄂空间数据基础设施平台（GeoBilbao / Bilbao Open Data）**
+
+* **主管政府部门**：毕尔巴鄂市议会规划与公共工程事务部 (Área de Obras Públicas y Planificación Urbana)
+* **官方网站**：[geobilbao.eus](https://www.geobilbao.eus) 或通过政务主网 [bilbao.eus](https://www.bilbao.eus) 的开放数据门户
+* **数据价值**：这是毕尔巴鄂最底层的官方 GIS（地理信息系统）与基础设施数据库。专项收录该桥梁精确的结构坐标、桥面材料参数，以及最关键的市政维护工程记录（例如该桥因玻璃桥面湿滑而引发的著名“防滑地毯铺设及改造工程”的市政档案），代表了最细颗粒度的纯政府技术数据。
